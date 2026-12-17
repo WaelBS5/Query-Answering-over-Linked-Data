@@ -1,0 +1,16 @@
+CONSTRUCT {
+  ?pub      dblp:authoredBy ?author .
+  ?pub      dblp:authoredBy ?coauthor .
+  ?author   dblp:primaryCreatorName ?name .
+  ?coauthor dblp:primaryCreatorName ?coname .
+}
+WHERE {
+  VALUES ?name  { "Jens Lehmann" }
+  VALUES ?venue { "ISWC" "ISWC (1)" "ISWC (2)" "ISWC (3)" "ISWC/ASWC" }
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       a dblp:Inproceedings ; dblp:publishedIn ?venue ;
+       dblp:authoredBy ?author ; dblp:authoredBy ?coauthor .
+  ?author   dblp:primaryCreatorName ?name .
+  ?coauthor dblp:primaryCreatorName ?coname .
+  FILTER(?coauthor != ?author)
+}

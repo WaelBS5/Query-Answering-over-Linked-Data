@@ -1,0 +1,240 @@
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/AliSN22>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/AliSN22>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/AliSN22>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC"""
+<https://dblp.org/rec/conf/semweb/AliSN22>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2022""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/AliSN22>,<https://dblp.org/rdf/schema#title>,"""REBench: Microbenchmarking Framework for Relation Extraction Systems."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/ZaheraVSN22>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/ZaheraVSN22>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/ZaheraVSN22>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC"""
+<https://dblp.org/rec/conf/semweb/ZaheraVSN22>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2022""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/ZaheraVSN22>,<https://dblp.org/rdf/schema#title>,"""MultPAX: Keyphrase Extraction Using Language Models and Knowledge Graphs."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BigerlCBSN22>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BigerlCBSN22>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BigerlCBSN22>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC"""
+<https://dblp.org/rec/conf/semweb/BigerlCBSN22>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2022""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BigerlCBSN22>,<https://dblp.org/rdf/schema#title>,"""Hashing the Hypertrie: Space- and Time-Efficient Indexing for SPARQL in Tensors."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SilvaRN21>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SilvaRN21>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SilvaRN21>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC"""
+<https://dblp.org/rec/conf/semweb/SilvaRN21>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2021""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SilvaRN21>,<https://dblp.org/rdf/schema#title>,"""Using Compositional Embeddings for Fact Checking."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/QudusRKN23>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/QudusRKN23>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/QudusRKN23>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC"""
+<https://dblp.org/rec/conf/semweb/QudusRKN23>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2023""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/QudusRKN23>,<https://dblp.org/rdf/schema#title>,"""TemporalFC: A Temporal Fact Checking Approach over Knowledge Graphs."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/QudusRSN22>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/QudusRSN22>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/QudusRSN22>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC"""
+<https://dblp.org/rec/conf/semweb/QudusRSN22>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2022""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/QudusRSN22>,<https://dblp.org/rdf/schema#title>,"""HybridFC: A Hybrid Fact-Checking Approach for Knowledge Graphs."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SavetaDFFHN15>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SavetaDFFHN15>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SavetaDFFHN15>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/SavetaDFFHN15>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2015""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SavetaDFFHN15>,<https://dblp.org/rdf/schema#title>,"""LANCE: Piercing to the Heart of Instance Matching Tools."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/MemarianiRSDN25>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/MemarianiRSDN25>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/MemarianiRSDN25>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/MemarianiRSDN25>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2026""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/MemarianiRSDN25>,<https://dblp.org/rdf/schema#title>,"""Link Prediction Under Non-targeted Attacks: Do Soft Labels Always Help?"""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/MorseyLAN11>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/MorseyLAN11>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/MorseyLAN11>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/MorseyLAN11>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2011""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/MorseyLAN11>,<https://dblp.org/rdf/schema#title>,"""DBpedia SPARQL Benchmark - Performance Assessment with Real Queries on Real Data."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/MoussallemGFN20>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/MoussallemGFN20>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/MoussallemGFN20>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/MoussallemGFN20>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2020""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/MoussallemGFN20>,<https://dblp.org/rdf/schema#title>,"""NABU - Multilingual Graph-Based Neural RDF Verbalizer."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/MoussallemSN19>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/MoussallemSN19>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/MoussallemSN19>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/MoussallemSN19>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2019""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/MoussallemSN19>,<https://dblp.org/rdf/schema#title>,"""THOTH: Neural Translation and Enrichment of Knowledge Graphs."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/Ngomo13>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/Ngomo13>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/Ngomo13>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/Ngomo13>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2013""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/Ngomo13>,<https://dblp.org/rdf/schema#title>,"""ORCHID - Reduction-Ratio-Optimal Computation of Geo-spatial Distances for Link Discovery."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/Ngomo14>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/Ngomo14>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/Ngomo14>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/Ngomo14>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2014""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/Ngomo14>,<https://dblp.org/rdf/schema#title>,"""HELIOS - Execution Optimization for Link Discovery."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SaleemMN15>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SaleemMN15>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SaleemMN15>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/SaleemMN15>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2015""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SaleemMN15>,<https://dblp.org/rdf/schema#title>,"""FEASIBLE: A Feature-Based SPARQL Benchmark Generation Framework."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SaleemNPDH13>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SaleemNPDH13>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SaleemNPDH13>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/SaleemNPDH13>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2013""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SaleemNPDH13>,<https://dblp.org/rdf/schema#title>,"""DAW: Duplicate-AWare Federated Query Processing over the Web of Data."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/Ngomo12>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/Ngomo12>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/Ngomo12>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/Ngomo12>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2012""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/Ngomo12>,<https://dblp.org/rdf/schema#title>,"""Link Discovery with Guaranteed Reduction Ratio in Affine Spaces with Minkowski Measures."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SavetaFFN18>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SavetaFFN18>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SavetaFFN18>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/SavetaFFN18>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2018""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SavetaFFN18>,<https://dblp.org/rdf/schema#title>,"""SPgen : A Benchmark Generator for Spatial Link Discovery Tools."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SpeckN14>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SpeckN14>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SpeckN14>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/SpeckN14>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2014""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SpeckN14>,<https://dblp.org/rdf/schema#title>,"""Ensemble Learning for Named Entity Recognition."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SyedRN19>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SyedRN19>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SyedRN19>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/SyedRN19>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2019""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SyedRN19>,<https://dblp.org/rdf/schema#title>,"""Unsupervised Discovery of Corroborative Paths for Fact Validation."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/UsbeckNRGCAB14>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/UsbeckNRGCAB14>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/UsbeckNRGCAB14>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/UsbeckNRGCAB14>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2014""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/UsbeckNRGCAB14>,<https://dblp.org/rdf/schema#title>,"""AGDISTIS - Graph-Based Disambiguation of Named Entities Using Linked Data."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/ZhangWSNQW20>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/ZhangWSNQW20>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/ZhangWSNQW20>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/ZhangWSNQW20>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2020""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/ZhangWSNQW20>,<https://dblp.org/rdf/schema#title>,"""Revealing Secrets in SPARQL Session Level."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/AbdulmaqsodMNS26>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/AbdulmaqsodMNS26>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/AbdulmaqsodMNS26>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/AbdulmaqsodMNS26>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2027""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/AbdulmaqsodMNS26>,<https://dblp.org/rdf/schema#title>,"""LYRA: Belief-Driven Scalable Class Expression Learning in Description Logics."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BeckerNS25>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BeckerNS25>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BeckerNS25>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/BeckerNS25>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2026""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BeckerNS25>,<https://dblp.org/rdf/schema#title>,"""Glide: Knowledge Graph Linking Using Distance-Aware Embeddings."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/LehmannGMN12>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/LehmannGMN12>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/LehmannGMN12>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/LehmannGMN12>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2012""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/LehmannGMN12>,<https://dblp.org/rdf/schema#title>,"""DeFacto - Deep Fact Validation."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BeckerNS26>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BeckerNS26>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BeckerNS26>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/BeckerNS26>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2027""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BeckerNS26>,<https://dblp.org/rdf/schema#title>,"""SECEA: Self Configuring Matcher Framework For Entity And Knowledge Graph Alignment."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BeckerSN24>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BeckerSN24>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BeckerSN24>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/BeckerSN24>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2025""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BeckerSN24>,<https://dblp.org/rdf/schema#title>,"""Blink: Blank Node Matching Using Embeddings."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BigerlCBSSN20>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BigerlCBSSN20>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BigerlCBSSN20>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/BigerlCBSSN20>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2020""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BigerlCBSSN20>,<https://dblp.org/rdf/schema#title>,"""Tentris - A Tensor-Based Triple Store."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BigerlKHN25>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BigerlKHN25>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BigerlKHN25>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/BigerlKHN25>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2026""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BigerlKHN25>,<https://dblp.org/rdf/schema#title>,"""Efficient Updates for Worst-Case Optimal Join Triple Stores."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/GerberHBSUN13>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/GerberHBSUN13>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/GerberHBSUN13>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/GerberHBSUN13>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2013""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/GerberHBSUN13>,<https://dblp.org/rdf/schema#title>,"""Real-Time RDF Extraction from Unstructured Data Streams."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BuhmannUNSBCMQ14>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BuhmannUNSBCMQ14>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BuhmannUNSBCMQ14>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (1)"""
+<https://dblp.org/rec/conf/semweb/BuhmannUNSBCMQ14>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2014""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BuhmannUNSBCMQ14>,<https://dblp.org/rdf/schema#title>,"""Web-Scale Extension of RDF Knowledge Bases from Templated Websites."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/ConradsLSMN17>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/ConradsLSMN17>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/ConradsLSMN17>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/ConradsLSMN17>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2017""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/ConradsLSMN17>,<https://dblp.org/rdf/schema#title>,"""Iguana: A Generic Framework for Benchmarking the Read-Write Performance of Triple Stores."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/Singh0NCPN019>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/Singh0NCPN019>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/Singh0NCPN019>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/Singh0NCPN019>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2019""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/Singh0NCPN019>,<https://dblp.org/rdf/schema#title>,"""QaldGen: Towards Microbenchmarking of Question Answering Systems over Knowledge Graphs."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/BuhmannUN15>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/BuhmannUN15>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/BuhmannUN15>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/BuhmannUN15>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2015""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/BuhmannUN15>,<https://dblp.org/rdf/schema#title>,"""ASSESS - Automatic Self-Assessment Using Linked Data."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/SaleemAHMN15>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/SaleemAHMN15>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/SaleemAHMN15>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/SaleemAHMN15>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2015""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/SaleemAHMN15>,<https://dblp.org/rdf/schema#title>,"""LSQ: The Linked SPARQL Queries Dataset."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/RoderSN20>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/RoderSN20>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/RoderSN20>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/RoderSN20>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2020""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/RoderSN20>,<https://dblp.org/rdf/schema#title>,"""Squirrel - Crawling RDF Knowledge Graphs on the Web."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/LehmannSBWSEBCS17>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/LehmannSBWSEBCS17>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/LehmannSBWSEBCS17>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/LehmannSBWSEBCS17>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2017""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/LehmannSBWSEBCS17>,<https://dblp.org/rdf/schema#title>,"""Distributed Semantic Analytics Using the SANSA Stack."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/QamarQRN26>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/QamarQRN26>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/QamarQRN26>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/QamarQRN26>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2027""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/QamarQRN26>,<https://dblp.org/rdf/schema#title>,"""RangeFC: Interval-Aware Temporal Fact Checking for Knowledge Graph."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/LehmannFGNSSUBGHLA12>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/LehmannFGNSSUBGHLA12>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/LehmannFGNSSUBGHLA12>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/LehmannFGNSSUBGHLA12>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2012""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/LehmannFGNSSUBGHLA12>,<https://dblp.org/rdf/schema#title>,"""deqa: Deep Web Extraction for Question Answering."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/NgomoHLSK11>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/NgomoHLSK11>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/NgomoHLSK11>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/NgomoHLSK11>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2011""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/NgomoHLSK11>,<https://dblp.org/rdf/schema#title>,"""SCMS - Semantifying Content Management Systems."""
+<https://dblp.org/pid/65/4336>,<https://dblp.org/rdf/schema#primaryCreatorName>,"""Axel-Cyrille Ngonga Ngomo"""
+<https://dblp.org/rec/conf/semweb/NgoliKZN25>,<https://dblp.org/rdf/schema#authoredBy>,<https://dblp.org/pid/65/4336>
+<https://dblp.org/rec/conf/semweb/NgoliKZN25>,<https://dblp.org/rdf/schema#publishedInStream>,<https://dblp.org/streams/conf/semweb>
+<https://dblp.org/rec/conf/semweb/NgoliKZN25>,<https://dblp.org/rdf/schema#publishedIn>,"""ISWC (2)"""
+<https://dblp.org/rec/conf/semweb/NgoliKZN25>,<https://dblp.org/rdf/schema#yearOfPublication>,"""2026""^^<http://www.w3.org/2001/XMLSchema#gYear>"
+<https://dblp.org/rec/conf/semweb/NgoliKZN25>,<https://dblp.org/rdf/schema#title>,"""Benchmarking Knowledge Editing Using Logical Rules."""
