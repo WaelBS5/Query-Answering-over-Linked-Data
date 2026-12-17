@@ -1,0 +1,2 @@
+SELECT (COUNT(DISTINCT ?pub) AS ?all)
+WHERE { ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> . }

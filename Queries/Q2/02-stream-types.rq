@@ -1,0 +1,5 @@
+SELECT ?type (COUNT(DISTINCT ?pub) AS ?n) WHERE {
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> .
+  ?pub a ?type .
+}
+GROUP BY ?type ORDER BY DESC(?n)

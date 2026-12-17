@@ -1,0 +1,2 @@
+# BROKEN — primaryFullCreatorName does not exist. Defect 4 in Table 7.
+  ?author dblp:primaryFullCreatorName ?name .

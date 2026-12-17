@@ -1,0 +1,8 @@
+SELECT ?year (COUNT(DISTINCT ?pub) AS ?papers) WHERE {
+  VALUES ?venue { "ISWC" "ISWC (1)" "ISWC (2)" "ISWC (3)" "ISWC/ASWC" }
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       a dblp:Inproceedings ;
+       dblp:publishedIn ?venue ;
+       dblp:yearOfPublication ?year .
+}
+GROUP BY ?year ORDER BY ?year
