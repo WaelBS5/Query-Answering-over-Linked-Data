@@ -69,15 +69,16 @@ Neither number is asserted in its graph: 40 is the count of distinct `authoredBy
 ## Repository layout
 
 ```
-paper/       paper.tex, paper.pdf
-queries/     every SPARQL query, in run order
-  q1/        Wikidata — entity resolution to final query
-  q2/        dblp — schema orientation to co-author counts
-  q3/        the two CONSTRUCT justifications
-results/     raw endpoint output, unedited
-  q1/ q2/    CSV, named to match the query that produced it
-  q3/        Turtle — the justification graphs
-baselines/   the LLM answers verified against the graphs
+Query Answering Over Linked Data.pdf   the paper (5 pages)
+ 
+Queries/        every SPARQL query, in run order
+  q1/           Wikidata — entity resolution through to the final query
+  q2/           dblp — schema orientation through to co-author counts
+  q3/           the two CONSTRUCT justifications
+ 
+Results/        raw endpoint output, unedited
+  q1/ q2/       CSV, named to match the query that produced it
+  q3/           CSV — the two justification graphs, one triple per row
 ```
 
 ## Endpoints
