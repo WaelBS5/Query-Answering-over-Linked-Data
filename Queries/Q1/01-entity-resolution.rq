@@ -1,0 +1,5 @@
+SELECT ?item ?itemLabel ?itemDescription WHERE {
+  VALUES ?label { "Alzheimer's disease"@en "signal transduction"@en }
+  ?item rdfs:label ?label .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

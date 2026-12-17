@@ -1,0 +1,92 @@
+geneLabel,processLabel,drugLabel,treatsLabel
+ABCA7,apolipoprotein A-I-mediated signaling pathway,,
+AP2A2,ephrin receptor signaling pathway,Hypothetical protein CT_005,
+AP2A2,ephrin receptor signaling pathway,Hypothetical protein CTL0260,
+AP2A2,ephrin receptor signaling pathway,Non-structural protein 10 [SARS CoV-2],
+AP2A2,"Wnt signaling pathway, planar cell polarity pathway",Hypothetical protein CT_005,
+AP2A2,"Wnt signaling pathway, planar cell polarity pathway",Hypothetical protein CTL0260,
+AP2A2,"Wnt signaling pathway, planar cell polarity pathway",Non-structural protein 10 [SARS CoV-2],
+APOE,cGMP-mediated signaling,,
+APOE,G protein-coupled receptor signaling pathway,,
+APOE,nitric oxide mediated signal transduction,,
+APP,G protein-coupled receptor signaling pathway,aducanumab,Alzheimer's disease
+APP,G protein-coupled receptor signaling pathway,reelin,
+APP,ionotropic glutamate receptor signaling pathway,aducanumab,Alzheimer's disease
+APP,ionotropic glutamate receptor signaling pathway,reelin,
+APP,Notch signaling pathway,aducanumab,Alzheimer's disease
+APP,Notch signaling pathway,reelin,
+ARHGAP20,signal transduction,,
+CAMK4,intracellular signal transduction,,
+CAMK4,signal transduction,,
+CD2AP,signal transduction,,
+CD33,immune response-inhibiting signal transduction,cytochrome b5 type B,
+CD33,immune response-inhibiting signal transduction,Emerin,
+CD33,immune response-inhibiting signal transduction,Stearoyl-CoA desaturase,
+CD33,immune response-inhibiting signal transduction,Tenomodulin,
+CD33,immune response-inhibiting signal transduction,Thrombospondin type 1 domain containing 7A,
+CD33,signal transduction,cytochrome b5 type B,
+CD33,signal transduction,Emerin,
+CD33,signal transduction,Stearoyl-CoA desaturase,
+CD33,signal transduction,Tenomodulin,
+CD33,signal transduction,Thrombospondin type 1 domain containing 7A,
+CDON,smoothened signaling pathway,,
+CLU,intrinsic apoptotic signaling pathway,,
+CLU,release of cytochrome c from mitochondria,,
+CR1,complement receptor mediated signaling pathway,,
+CRADD,apoptotic signaling pathway,,
+CRADD,"DNA damage response, signal transduction by p53 class mediator resulting in cell cycle arrest",,
+CRADD,extrinsic apoptotic signaling pathway via death domain receptors,,
+CRADD,signal transduction,,
+CYCS,intrinsic apoptotic signaling pathway,,
+ELMO1,Fc-gamma receptor signaling pathway involved in phagocytosis,,
+ELMO1,Rac protein signal transduction,,
+ELMO1,vascular endothelial growth factor receptor signaling pathway,,
+FERMT2,integrin-mediated signaling pathway,,
+FERMT2,transforming growth factor beta receptor signaling pathway,,
+FERMT2,Wnt signaling pathway,,
+FMN2,intracellular signal transduction,,
+GAB2,cytokine-mediated signaling pathway,,
+GAB2,Fc-epsilon receptor signaling pathway,,
+GAB2,phosphatidylinositol-mediated signaling,,
+GAB2,transmembrane receptor protein tyrosine kinase signaling pathway,,
+GABRG3,signal transduction,,
+GABRG3,signal transduction,picrotoxin,
+GPC6,"Wnt signaling pathway, planar cell polarity pathway",,
+INPP5D,cytokine-mediated signaling pathway,,
+INPP5D,intracellular signal transduction,,
+INPP5D,signal transduction,,
+INPP5D,T cell receptor signaling pathway,,
+MPZL1,signal transduction,,
+MPZL1,transmembrane receptor protein tyrosine kinase signaling pathway,,
+NCS1,phosphatidylinositol-mediated signaling,,
+NECTIN2,signal transduction,,
+PLPP4,Fc-gamma receptor signaling pathway involved in phagocytosis,,
+PLPP4,signal transduction,,
+PTK2B,cell surface receptor signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,chemokine-mediated signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,epidermal growth factor receptor signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,integrin-mediated signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,interleukin-2-mediated signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,interleukin-7-mediated signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,ionotropic glutamate receptor signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,MAPK cascade,defactinib,low-grade serous carcinoma
+PTK2B,signal transduction,defactinib,low-grade serous carcinoma
+PTK2B,tumor necrosis factor-mediated signaling pathway,defactinib,low-grade serous carcinoma
+PTK2B,vascular endothelial growth factor receptor signaling pathway,defactinib,low-grade serous carcinoma
+RELN,reelin-mediated signaling pathway,,
+SORL1,signal transduction,,
+SQSTM1,interleukin-1-mediated signaling pathway,,
+SQSTM1,intracellular signal transduction,,
+ST18,interleukin-1-mediated signaling pathway,,
+ST18,interleukin-6-mediated signaling pathway,,
+ST18,tumor necrosis factor-mediated signaling pathway,,
+STK11,canonical Wnt signaling pathway,,
+STK11,intrinsic apoptotic signaling pathway by p53 class mediator,,
+STK11,T cell receptor signaling pathway,,
+STK24,intrinsic apoptotic signaling pathway in response to oxidative stress,bosutinib,leukemia
+STK24,MAPK cascade,bosutinib,leukemia
+STK24,signal transduction,bosutinib,leukemia
+STK24,stress-activated protein kinase signaling cascade,bosutinib,leukemia
+STK32B,intracellular signal transduction,,
+TREM2,signal transduction,,
+TRIP4,intracellular estrogen receptor signaling pathway,,

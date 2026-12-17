@@ -1,0 +1,6 @@
+SELECT (COUNT(DISTINCT ?gene) AS ?genes) (COUNT(DISTINCT ?process) AS ?processes)
+WHERE {
+  wd:Q11081     wdt:P2293 ?gene .
+  ?gene         wdt:P688  ?gene_product .
+  ?gene_product wdt:P682  ?process .
+}

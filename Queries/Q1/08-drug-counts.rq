@@ -1,0 +1,8 @@
+SELECT (COUNT(DISTINCT ?gene) AS ?genes_with_drug) (COUNT(DISTINCT ?drug) AS ?drugs)
+WHERE {
+  wd:Q11081     wdt:P2293 ?gene .
+  ?gene         wdt:P688  ?gene_product .
+  ?gene_product wdt:P682  ?process .
+  ?process (wdt:P279|wdt:P361)* wd:Q828130 .
+  ?drug         wdt:P129  ?gene_product .
+}

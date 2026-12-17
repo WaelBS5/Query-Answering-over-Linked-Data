@@ -1,0 +1,1231 @@
+geneLabel,processLabel
+ABCA7,amyloid-beta clearance by cellular catabolic process
+ABCA7,amyloid-beta formation
+ABCA7,apolipoprotein A-I-mediated signaling pathway
+ABCA7,cholesterol efflux
+ABCA7,high-density lipoprotein particle assembly
+ABCA7,lipid transport
+ABCA7,memory
+ABCA7,negative regulation of amyloid precursor protein biosynthetic process
+ABCA7,negative regulation of amyloid-beta formation
+ABCA7,negative regulation of endocytosis
+ABCA7,peptide cross-linking
+ABCA7,phagocytosis
+ABCA7,phospholipid efflux
+ABCA7,phospholipid translocation
+ABCA7,plasma membrane raft organization
+ABCA7,positive regulation of amyloid-beta clearance
+ABCA7,positive regulation of cholesterol efflux
+ABCA7,positive regulation of engulfment of apoptotic cell
+ABCA7,positive regulation of ERK1 and ERK2 cascade
+ABCA7,positive regulation of phagocytosis
+ABCA7,positive regulation of phospholipid efflux
+ABCA7,positive regulation of protein localization to cell surface
+ABCA7,protein localization to nucleus
+ABCA7,regulation of amyloid precursor protein catabolic process
+ABCA7,transmembrane transport
+AFF1,"regulation of transcription, DNA-templated"
+ANO4,calcium activated galactosylceramide scrambling
+ANO4,calcium activated phosphatidylcholine scrambling
+ANO4,calcium activated phosphatidylserine scrambling
+ANO4,calcium activated phospholipid scrambling
+ANO4,chloride transport
+ANO4,ion transmembrane transport
+ANO4,lipid transport
+AP2A2,antigen processing and presentation of exogenous peptide antigen via MHC class II
+AP2A2,clathrin-dependent endocytosis
+AP2A2,endocytosis
+AP2A2,ephrin receptor signaling pathway
+AP2A2,intracellular protein transport
+AP2A2,low-density lipoprotein particle clearance
+AP2A2,low-density lipoprotein particle receptor catabolic process
+AP2A2,membrane organization
+AP2A2,microtubule-based movement
+AP2A2,mitigation of host defenses by virus
+AP2A2,neutrophil degranulation
+AP2A2,protein transport
+AP2A2,transport
+AP2A2,vesicle-mediated transport
+AP2A2,"Wnt signaling pathway, planar cell polarity pathway"
+APOC1,cholesterol efflux
+APOC1,cholesterol metabolic process
+APOC1,chylomicron remnant clearance
+APOC1,high-density lipoprotein particle remodeling
+APOC1,lipid metabolism
+APOC1,lipid transport
+APOC1,lipoprotein metabolic process
+APOC1,negative regulation of cholesterol transport
+APOC1,negative regulation of fatty acid biosynthetic process
+APOC1,negative regulation of lipid catabolic process
+APOC1,negative regulation of lipid metabolic process
+APOC1,negative regulation of lipoprotein lipase activity
+APOC1,negative regulation of phosphatidylcholine catabolic process
+APOC1,negative regulation of receptor-mediated endocytosis
+APOC1,negative regulation of very-low-density lipoprotein particle clearance
+APOC1,phospholipid efflux
+APOC1,plasma lipoprotein particle remodeling
+APOC1,positive regulation of catalytic activity
+APOC1,positive regulation of cholesterol esterification
+APOC1,regulation of cholesterol transport
+APOC1,triglyceride metabolic process
+APOC1,very-low-density lipoprotein particle assembly
+APOC1,very-low-density lipoprotein particle clearance
+APOE,AMPA glutamate receptor clustering
+APOE,artery morphogenesis
+APOE,cellular calcium ion homeostasis
+APOE,cellular oxidant detoxification
+APOE,cGMP-mediated signaling
+APOE,cholesterol catabolic process
+APOE,cholesterol efflux
+APOE,cholesterol homeostasis
+APOE,cholesterol metabolic process
+APOE,chylomicron remnant clearance
+APOE,cytoskeleton organization
+APOE,fatty acid homeostasis
+APOE,G protein-coupled receptor signaling pathway
+APOE,high-density lipoprotein particle assembly
+APOE,high-density lipoprotein particle clearance
+APOE,high-density lipoprotein particle remodeling
+APOE,intracellular transport
+APOE,lipid homeostasis
+APOE,lipid metabolism
+APOE,lipid transport
+APOE,lipid transport involved in lipid storage
+APOE,lipoprotein biosynthetic process
+APOE,lipoprotein catabolic process
+APOE,lipoprotein metabolic process
+APOE,long-chain fatty acid transport
+APOE,low-density lipoprotein particle remodeling
+APOE,maintenance of location in cell
+APOE,negative regulation of amyloid-beta formation
+APOE,negative regulation of blood coagulation
+APOE,negative regulation of blood vessel endothelial cell migration
+APOE,negative regulation of canonical Wnt signaling pathway
+APOE,negative regulation of cholesterol biosynthetic process
+APOE,negative regulation of cholesterol efflux
+APOE,negative regulation of dendritic spine development
+APOE,negative regulation of dendritic spine maintenance
+APOE,negative regulation of endothelial cell proliferation
+APOE,negative regulation of inflammatory response
+APOE,negative regulation of lipid biosynthetic process
+APOE,negative regulation of lipid transport across blood-brain barrier
+APOE,negative regulation of MAP kinase activity
+APOE,negative regulation of neuron apoptotic process
+APOE,negative regulation of neuron death
+APOE,negative regulation of phospholipid efflux
+APOE,negative regulation of platelet activation
+APOE,negative regulation of postsynaptic membrane organization
+APOE,negative regulation of presynaptic membrane organization
+APOE,neuron projection regeneration
+APOE,nitric oxide mediated signal transduction
+APOE,NMDA glutamate receptor clustering
+APOE,phospholipid efflux
+APOE,positive regulation by host of viral process
+APOE,positive regulation of amyloid-beta formation
+APOE,positive regulation of cholesterol efflux
+APOE,positive regulation of cholesterol esterification
+APOE,positive regulation of dendritic spine development
+APOE,positive regulation of dendritic spine maintenance
+APOE,positive regulation of lipid biosynthetic process
+APOE,positive regulation of lipid transport across blood-brain barrier
+APOE,positive regulation of low-density lipoprotein particle receptor catabolic process
+APOE,positive regulation of membrane protein ectodomain proteolysis
+APOE,positive regulation of neurofibrillary tangle assembly
+APOE,positive regulation of neuron death
+APOE,positive regulation of nitric-oxide synthase activity
+APOE,positive regulation of phospholipid efflux
+APOE,positive regulation of postsynaptic membrane organization
+APOE,positive regulation of presynaptic membrane organization
+APOE,protein import
+APOE,receptor-mediated endocytosis
+APOE,regulation of amyloid-beta clearance
+APOE,regulation of axon extension
+APOE,regulation of Cdc42 protein signal transduction
+APOE,regulation of gene expression
+APOE,regulation of neuron death
+APOE,regulation of neuronal synaptic plasticity
+APOE,regulation of tau-protein kinase activity
+APOE,response to dietary excess
+APOE,response to oxidative stress
+APOE,response to reactive oxygen species
+APOE,retinoid metabolic process
+APOE,reverse cholesterol transport
+APOE,steroid metabolic process
+APOE,"synaptic transmission, cholinergic"
+APOE,transport
+APOE,triglyceride catabolic process
+APOE,triglyceride homeostasis
+APOE,triglyceride metabolic process
+APOE,vasodilation
+APOE,very-low-density lipoprotein particle clearance
+APOE,very-low-density lipoprotein particle remodeling
+APOE,virion assembly
+APP,adult locomotory behavior
+APP,amyloid fibril formation
+APP,antibacterial humoral response
+APP,antifungal humoral response
+APP,apoptotic process
+APP,astrocyte activation
+APP,astrocyte activation involved in immune response
+APP,axo-dendritic transport
+APP,axon midline choice point recognition
+APP,axonogenesis
+APP,cell adhesion
+APP,cellular copper ion homeostasis
+APP,cellular process or phenomenon
+APP,cellular response to amyloid-beta
+APP,cellular response to cAMP
+APP,cellular response to copper ion
+APP,cellular response to manganese ion
+APP,cellular response to nerve growth factor stimulus
+APP,cellular response to norepinephrine stimulus
+APP,cholesterol metabolic process
+APP,cognition
+APP,collateral sprouting in absence of injury
+APP,defense response to Gram-negative bacterium
+APP,defense response to Gram-positive bacterium
+APP,dendrite development
+APP,endocytosis
+APP,extracellular matrix organization
+APP,forebrain development
+APP,G protein-coupled receptor signaling pathway
+APP,innate immune response
+APP,ionotropic glutamate receptor signaling pathway
+APP,learning
+APP,learning or memory
+APP,locomotory behavior
+APP,mating behavior
+APP,microglia development
+APP,modulation of excitatory postsynaptic potential
+APP,mRNA polyadenylation
+APP,negative regulation of cell population proliferation
+APP,negative regulation of endopeptidase activity
+APP,negative regulation of gene expression
+APP,negative regulation of long-term synaptic potentiation
+APP,negative regulation of low-density lipoprotein receptor activity
+APP,negative regulation of neuron differentiation
+APP,negative regulation of peptidase activity
+APP,nervous system development
+APP,neuromuscular process controlling balance
+APP,neuron apoptotic process
+APP,neuron projection development
+APP,neuron projection maintenance
+APP,neuron remodeling
+APP,Notch signaling pathway
+APP,platelet degranulation
+APP,positive regulation of amyloid fibril formation
+APP,positive regulation of amyloid-beta formation
+APP,positive regulation of astrocyte activation
+APP,positive regulation of DNA-binding transcription factor activity
+APP,positive regulation of ERK1 and ERK2 cascade
+APP,positive regulation of G2/M transition of mitotic cell cycle
+APP,positive regulation of gene expression
+APP,positive regulation of glycolytic process
+APP,positive regulation of JNK cascade
+APP,positive regulation of long-term synaptic potentiation
+APP,positive regulation of microglial cell activation
+APP,positive regulation of mitotic cell cycle
+APP,positive regulation of NF-kappaB transcription factor activity
+APP,positive regulation of NIK/NF-kappaB signaling
+APP,positive regulation of peptidase activity
+APP,positive regulation of peptidyl-serine phosphorylation
+APP,positive regulation of peptidyl-threonine phosphorylation
+APP,positive regulation of phosphorylation
+APP,positive regulation of protein binding
+APP,positive regulation of protein phosphorylation
+APP,positive regulation of signaling receptor activity
+APP,positive regulation of T cell migration
+APP,positive regulation of transcription by RNA polymerase II
+APP,post-translational protein modification
+APP,protein phosphorylation
+APP,regulation of epidermal growth factor-activated receptor activity
+APP,regulation of gene expression
+APP,regulation of long-term neuronal synaptic plasticity
+APP,regulation of multicellular organism growth
+APP,regulation of NMDA receptor activity
+APP,regulation of peptidyl-tyrosine phosphorylation
+APP,regulation of presynapse assembly
+APP,regulation of protein binding
+APP,regulation of spontaneous synaptic transmission
+APP,regulation of synapse structure or activity
+APP,regulation of translation
+APP,regulation of Wnt signaling pathway
+APP,response to interleukin-1
+APP,response to lead ion
+APP,response to oxidative stress
+APP,response to radiation
+APP,response to yeast
+APP,smooth endoplasmic reticulum calcium ion homeostasis
+APP,suckling behavior
+APP,synapse organization
+APP,synaptic assembly at neuromuscular junction
+APP,tumor necrosis factor production
+APP,visual learning
+ARHGAP20,positive regulation of GTPase activity
+ARHGAP20,regulation of small GTPase mediated signal transduction
+ARHGAP20,signal transduction
+BCAS3,activation of GTPase activity
+BCAS3,angiogenesis
+BCAS3,cellular response to estrogen stimulus
+BCAS3,Golgi organization
+BCAS3,microtubule organizing center organization
+BCAS3,negative regulation of focal adhesion assembly
+BCAS3,negative regulation of GTPase activity
+BCAS3,positive regulation of actin cytoskeleton reorganization
+BCAS3,positive regulation of catalytic activity
+BCAS3,positive regulation of endothelial cell migration
+BCAS3,positive regulation of filopodium assembly
+BCAS3,positive regulation of GTPase activity
+BCAS3,positive regulation of intracellular protein transport
+BCAS3,positive regulation of transcription by RNA polymerase II
+BCAS3,regulation of establishment of cell polarity
+BCAS3,"regulation of transcription, DNA-templated"
+BCAS3,response to starvation
+BCAS3,"transcription, DNA-templated"
+BCAS3,tube formation
+BCAS3,vesicle-mediated transport
+BIN1,cell differentiation
+BIN1,cell population proliferation
+BIN1,cytoskeleton organization
+BIN1,endocytosis
+BIN1,endosome to lysosome transport
+BIN1,lipid tube assembly
+BIN1,membrane organization
+BIN1,multicellular organism development
+BIN1,muscle cell differentiation
+BIN1,negative regulation of amyloid-beta formation
+BIN1,negative regulation of aspartic-type endopeptidase activity involved in amyloid precursor protein catabolic process
+BIN1,negative regulation of calcium ion transmembrane transport via high voltage-gated calcium channel
+BIN1,negative regulation of potassium ion transmembrane transport
+BIN1,negative regulation of ventricular cardiac muscle cell action potential
+BIN1,nucleus localization
+BIN1,nucleus organization
+BIN1,positive regulation of actin filament polymerization
+BIN1,positive regulation of apoptotic process
+BIN1,positive regulation of astrocyte differentiation
+BIN1,regulation of endocytosis
+BIN1,regulation of heart rate by cardiac conduction
+BIN1,regulation of neuron differentiation
+BIN1,T-tubule organization
+BIN1,viral process
+BMPER,blood vessel endothelial cell proliferation involved in sprouting angiogenesis
+BMPER,endothelial cell activation
+BMPER,inner ear development
+BMPER,negative regulation of BMP signaling pathway
+BMPER,positive regulation of ERK1 and ERK2 cascade
+BMPER,positive regulation of sprouting angiogenesis
+BMPER,regulation of endothelial cell migration
+BMPER,regulation of pathway-restricted SMAD protein phosphorylation
+BMPER,ureteric bud development
+CACNA1G,action potential
+CACNA1G,AV node cell action potential
+CACNA1G,AV node cell to bundle of His cell signaling
+CACNA1G,calcium ion import
+CACNA1G,calcium ion transmembrane transport
+CACNA1G,calcium ion transport
+CACNA1G,cardiac muscle cell action potential involved in contraction
+CACNA1G,chemical synaptic transmission
+CACNA1G,ion transport
+CACNA1G,membrane depolarization during action potential
+CACNA1G,membrane depolarization during AV node cell action potential
+CACNA1G,membrane depolarization during SA node cell action potential
+CACNA1G,neuronal action potential
+CACNA1G,positive regulation of calcium ion-dependent exocytosis
+CACNA1G,regulation of atrial cardiac muscle cell membrane depolarization
+CACNA1G,regulation of heart rate
+CACNA1G,regulation of heart rate by cardiac conduction
+CACNA1G,regulation of ion transmembrane transport
+CACNA1G,regulation of membrane potential
+CACNA1G,response to nickel cation
+CACNA1G,SA node cell action potential
+CACNA1G,SA node cell to atrial cardiac muscle cell signaling
+CACNA1G,sodium ion transmembrane transport
+CACNA1G,transmembrane transport
+CAMK4,adaptive immune response
+CAMK4,immune system process
+CAMK4,inflammatory response
+CAMK4,intracellular signal transduction
+CAMK4,long-term memory
+CAMK4,myeloid dendritic cell cytokine production
+CAMK4,myeloid dendritic cell differentiation
+CAMK4,peptidyl-serine phosphorylation
+CAMK4,phosphorylation
+CAMK4,"positive regulation of transcription, DNA-templated"
+CAMK4,protein autophosphorylation
+CAMK4,protein phosphorylation
+CAMK4,regulation of osteoclast differentiation
+CAMK4,regulation of T cell differentiation in thymus
+CAMK4,signal transduction
+CASS4,actin filament reorganization
+CASS4,cell adhesion
+CASS4,cell migration
+CASS4,positive regulation of cell migration
+CASS4,positive regulation of protein tyrosine kinase activity
+CASS4,positive regulation of substrate adhesion-dependent cell spreading
+CD2AP,actin filament organization
+CD2AP,cell cycle
+CD2AP,cell division
+CD2AP,cell migration
+CD2AP,cell-cell adhesion
+CD2AP,negative regulation of small GTPase mediated signal transduction
+CD2AP,negative regulation of transforming growth factor beta1 production
+CD2AP,positive regulation of protein localization to nucleus
+CD2AP,positive regulation of protein secretion
+CD2AP,proteasome-mediated ubiquitin-dependent protein catabolic process
+CD2AP,protein-containing complex assembly
+CD2AP,regulation of actin cytoskeleton reorganization
+CD2AP,regulation of receptor-mediated endocytosis
+CD2AP,signal transduction
+CD2AP,"substrate-dependent cell migration, cell extension"
+CD2AP,vesicle organization
+CD33,cell adhesion
+CD33,cell-cell adhesion
+CD33,cell-cell signaling
+CD33,immune response-inhibiting signal transduction
+CD33,negative regulation of calcium ion transport
+CD33,negative regulation of cell population proliferation
+CD33,negative regulation of interleukin-1 beta production
+CD33,negative regulation of interleukin-8 production
+CD33,negative regulation of monocyte activation
+CD33,negative regulation of tumor necrosis factor production
+CD33,neutrophil degranulation
+CD33,positive regulation of protein secretion
+CD33,positive regulation of protein tyrosine phosphatase activity
+CD33,regulation of immune response
+CD33,signal transduction
+CDON,anterior/posterior pattern specification
+CDON,cell adhesion
+CDON,cell fate specification
+CDON,cerebral cortex development
+CDON,embryonic body morphogenesis
+CDON,embryonic morphogenesis
+CDON,embryonic retina morphogenesis in camera-type eye
+CDON,lens development in camera-type eye
+CDON,myoblast fusion
+CDON,positive regulation of MAPK cascade
+CDON,positive regulation of muscle cell differentiation
+CDON,positive regulation of myoblast differentiation
+CDON,positive regulation of neural precursor cell proliferation
+CDON,positive regulation of neuron differentiation
+CDON,positive regulation of protein phosphorylation
+CDON,positive regulation of skeletal muscle tissue development
+CDON,positive regulation of small GTPase mediated signal transduction
+CDON,positive regulation of transcription by RNA polymerase II
+CDON,regulation of neuron differentiation
+CDON,regulation of protein heterodimerization activity
+CDON,skeletal muscle satellite cell differentiation
+CDON,smoothened signaling pathway
+CDON,striated muscle cell differentiation
+CELF1,embryo development
+CELF1,embryo development ending in birth or egg hatching
+CELF1,germ cell development
+CELF1,mRNA processing
+CELF1,mRNA splice site selection
+CELF1,negative regulation of translation
+CELF1,"regulation of alternative mRNA splicing, via spliceosome"
+CELF1,regulation of RNA splicing
+CELF1,RNA interference
+CELF1,RNA splicing
+CLMN,negative regulation of cell population proliferation
+CLMN,neuron projection development
+CLMN,nuclear migration
+CLMN,nucleus localization
+CLU,antimicrobial humoral response
+CLU,apoptotic process
+CLU,cell death
+CLU,cell morphogenesis
+CLU,central nervous system myelin maintenance
+CLU,chaperone-mediated protein complex assembly
+CLU,chaperone-mediated protein folding
+CLU,complement activation
+CLU,"complement activation, classical pathway"
+CLU,immune system process
+CLU,innate immune response
+CLU,intrinsic apoptotic signaling pathway
+CLU,lipid metabolism
+CLU,microglial cell activation
+CLU,microglial cell proliferation
+CLU,negative regulation of amyloid-beta formation
+CLU,negative regulation of intrinsic apoptotic signaling pathway in response to DNA damage
+CLU,negative regulation of protein homooligomerization
+CLU,platelet degranulation
+CLU,positive regulation of amyloid-beta formation
+CLU,positive regulation of apoptotic process
+CLU,positive regulation of intrinsic apoptotic signaling pathway
+CLU,positive regulation of neurofibrillary tangle assembly
+CLU,positive regulation of neuron death
+CLU,positive regulation of NF-kappaB transcription factor activity
+CLU,positive regulation of nitric oxide biosynthetic process
+CLU,positive regulation of proteasomal ubiquitin-dependent protein catabolic process
+CLU,positive regulation of tau-protein kinase activity
+CLU,positive regulation of tumor necrosis factor production
+CLU,positive regulation of ubiquitin-dependent protein catabolic process
+CLU,protein import
+CLU,protein stabilization
+CLU,regulation of amyloid-beta clearance
+CLU,regulation of neuron death
+CLU,regulation of neuronal signal transduction
+CLU,release of cytochrome c from mitochondria
+CLU,response to misfolded protein
+CLU,response to virus
+CLU,reverse cholesterol transport
+CNTNAP2,adult behavior
+CNTNAP2,brain development
+CNTNAP2,cell adhesion
+CNTNAP2,cerebral cortex development
+CNTNAP2,clustering of voltage-gated potassium channels
+CNTNAP2,learning
+CNTNAP2,limbic system development
+CNTNAP2,neuron projection development
+CNTNAP2,neuron projection morphogenesis
+CNTNAP2,neuron recognition
+CNTNAP2,protein localization to juxtaparanode region of axon
+CNTNAP2,social behavior
+CNTNAP2,striatum development
+CNTNAP2,superior temporal gyrus development
+CNTNAP2,thalamus development
+CNTNAP2,transmission of nerve impulse
+CNTNAP2,vocal learning
+CNTNAP2,vocalization behavior
+CR1,"complement activation, classical pathway"
+CR1,complement receptor mediated signaling pathway
+CR1,immune system process
+CR1,innate immune response
+CR1,"negative regulation of complement activation, alternative pathway"
+CR1,"negative regulation of complement activation, classical pathway"
+CR1,negative regulation of serine-type endopeptidase activity
+CR1,neutrophil degranulation
+CR1,positive regulation of serine-type endopeptidase activity
+CR1,regulation of complement activation
+CR1,regulation of regulatory T cell differentiation
+CR1,viral entry into host cell
+CR1,viral process
+CRADD,activation of cysteine-type endopeptidase activity involved in apoptotic process
+CRADD,apoptotic process
+CRADD,apoptotic signaling pathway
+CRADD,cellular response to mechanical stimulus
+CRADD,"DNA damage response, signal transduction by p53 class mediator resulting in cell cycle arrest"
+CRADD,extrinsic apoptotic signaling pathway via death domain receptors
+CRADD,positive regulation of apoptotic process
+CRADD,positive regulation of apoptotic signaling pathway
+CRADD,regulation of apoptotic process
+CRADD,signal transduction
+CSMD1,glucose homeostasis
+CSMD1,startle response
+CTNNA2,axonogenesis
+CTNNA2,brain morphogenesis
+CTNNA2,cell adhesion
+CTNNA2,cell differentiation
+CTNNA2,cell-cell adhesion
+CTNNA2,cytoskeleton organization
+CTNNA2,dendrite morphogenesis
+CTNNA2,modification of postsynaptic actin cytoskeleton
+CTNNA2,multicellular organism development
+CTNNA2,negative regulation of Arp2/3 complex-mediated actin nucleation
+CTNNA2,positive regulation of muscle cell differentiation
+CTNNA2,prepulse inhibition
+CTNNA2,radial glia guided migration of Purkinje cell
+CTNNA2,regulation of neuron migration
+CTNNA2,regulation of neuron projection development
+CTNNA2,regulation of synapse structural plasticity
+CYCS,activation of cysteine-type endopeptidase activity involved in apoptotic process by cytochrome c
+CYCS,apoptotic process
+CYCS,cellular respiration
+CYCS,cellular response to oxidative stress
+CYCS,intrinsic apoptotic signaling pathway
+CYCS,"mitochondrial electron transport, cytochrome c to oxygen"
+CYCS,"mitochondrial electron transport, ubiquinol to cytochrome c"
+CYCS,mitochondrion organization
+CYCS,protein dephosphorylation
+DCHS2,biological process
+DCHS2,cell adhesion
+DCHS2,cell-cell adhesion
+DCHS2,homophilic cell adhesion via plasma membrane adhesion molecules
+DIP2C,biological process
+DIP2C,metabolism
+DMXL1,vacuolar acidification
+DMXL1,vacuolar proton-transporting V-type ATPase complex assembly
+ELMO1,actin cytoskeleton organization
+ELMO1,actin filament-based process
+ELMO1,apoptotic process
+ELMO1,cell migration
+ELMO1,cell motility
+ELMO1,Fc-gamma receptor signaling pathway involved in phagocytosis
+ELMO1,mitigation of host defenses by virus
+ELMO1,phagocytosis
+ELMO1,"phagocytosis, engulfment"
+ELMO1,Rac protein signal transduction
+ELMO1,regulation of molecular function
+ELMO1,vascular endothelial growth factor receptor signaling pathway
+EXOC4,chemical synaptic transmission
+EXOC4,exocytosis
+EXOC4,Golgi to plasma membrane transport
+EXOC4,paraxial mesoderm formation
+EXOC4,protein targeting to membrane
+EXOC4,protein transport
+EXOC4,regulation of macroautophagy
+EXOC4,transport
+EXOC4,vesicle docking involved in exocytosis
+EXOC4,vesicle targeting
+EXOC4,vesicle tethering involved in exocytosis
+FERMT2,cell adhesion
+FERMT2,cell junction assembly
+FERMT2,cell-matrix adhesion
+FERMT2,focal adhesion assembly
+FERMT2,integrin activation
+FERMT2,integrin-mediated signaling pathway
+FERMT2,protein localization to membrane
+FERMT2,regulation of cell shape
+FERMT2,substrate adhesion-dependent cell spreading
+FERMT2,transforming growth factor beta receptor signaling pathway
+FERMT2,Wnt signaling pathway
+FMN2,actin filament bundle assembly
+FMN2,cellular response to DNA damage stimulus
+FMN2,cellular response to hypoxia
+FMN2,establishment of meiotic spindle localization
+FMN2,formin-nucleated actin cable assembly
+FMN2,homologous chromosome movement towards spindle pole in meiosis I anaphase
+FMN2,intracellular signal transduction
+FMN2,intracellular transport
+FMN2,meiotic chromosome movement towards spindle pole
+FMN2,multicellular organism development
+FMN2,negative regulation of apoptotic process
+FMN2,negative regulation of protein catabolic process
+FMN2,oogenesis
+FMN2,polar body extrusion after meiotic divisions
+FMN2,positive regulation of actin nucleation
+FMN2,positive regulation of double-strand break repair
+FMN2,protein transport
+FMN2,vesicle-mediated transport
+GAB2,axon guidance
+GAB2,cytokine-mediated signaling pathway
+GAB2,Fc-epsilon receptor signaling pathway
+GAB2,osteoclast differentiation
+GAB2,phosphatidylinositol-3-phosphate biosynthetic process
+GAB2,phosphatidylinositol-mediated signaling
+GAB2,positive regulation of cell population proliferation
+GAB2,positive regulation of mast cell degranulation
+GAB2,transmembrane receptor protein tyrosine kinase signaling pathway
+GABRG3,chemical synaptic transmission
+GABRG3,chloride transmembrane transport
+GABRG3,chloride transport
+GABRG3,gamma-aminobutyric acid signaling pathway
+GABRG3,ion transmembrane transport
+GABRG3,ion transport
+GABRG3,nervous system process
+GABRG3,regulation of membrane potential
+GABRG3,regulation of postsynaptic membrane potential
+GABRG3,signal transduction
+GABRG3,"synaptic transmission, GABAergic"
+GLIS3,negative regulation of transcription by RNA polymerase II
+GLIS3,positive regulation of transcription by RNA polymerase II
+GLIS3,regulation of transcription by RNA polymerase II
+GLIS3,"regulation of transcription, DNA-templated"
+GLIS3,transcription by RNA polymerase II
+GLIS3,"transcription, DNA-templated"
+GPC6,cell migration
+GPC6,glycosaminoglycan biosynthetic process
+GPC6,glycosaminoglycan catabolic process
+GPC6,glycosaminoglycan metabolic process
+GPC6,regulation of neurotransmitter receptor localization to postsynaptic specialization membrane
+GPC6,regulation of protein localization to membrane
+GPC6,regulation of signal transduction
+GPC6,retinoid metabolic process
+GPC6,"Wnt signaling pathway, planar cell polarity pathway"
+HECW1,negative regulation of canonical Wnt signaling pathway
+HECW1,negative regulation of sodium ion transmembrane transporter activity
+HECW1,positive regulation of protein catabolic process
+HECW1,proteasome-mediated ubiquitin-dependent protein catabolic process
+HECW1,protein polyubiquitination
+HECW1,protein ubiquitination
+HECW1,regulation of dendrite morphogenesis
+HECW1,ubiquitin-dependent protein catabolic process
+INPP5D,apoptotic process
+INPP5D,cytokine-mediated signaling pathway
+INPP5D,determination of adult lifespan
+INPP5D,immune system process
+INPP5D,immunoglobulin mediated immune response
+INPP5D,inositol phosphate metabolic process
+INPP5D,intracellular signal transduction
+INPP5D,leukocyte migration
+INPP5D,negative regulation of B cell activation
+INPP5D,negative regulation of B cell proliferation
+INPP5D,negative regulation of bone resorption
+INPP5D,negative regulation of cell population proliferation
+INPP5D,negative regulation of granulocyte differentiation
+INPP5D,negative regulation of immune response
+INPP5D,negative regulation of monocyte differentiation
+INPP5D,negative regulation of neutrophil differentiation
+INPP5D,negative regulation of osteoclast differentiation
+INPP5D,negative regulation of signal transduction
+INPP5D,phosphate-containing compound metabolic process
+INPP5D,phosphatidylinositol biosynthetic process
+INPP5D,phosphatidylinositol dephosphorylation
+INPP5D,positive regulation of apoptotic process
+INPP5D,positive regulation of B cell differentiation
+INPP5D,positive regulation of erythrocyte differentiation
+INPP5D,positive regulation of lymphocyte differentiation
+INPP5D,signal transduction
+INPP5D,T cell receptor signaling pathway
+LIMS2,cell junction assembly
+LIMS2,cell-cell adhesion
+LIMS2,cell-cell junction organization
+LIMS2,negative regulation of apoptotic process
+LIMS2,negative regulation of epithelial cell proliferation
+LIMS2,negative regulation of hepatocyte proliferation
+LIMS2,negative regulation of neural precursor cell proliferation
+LIMS2,positive regulation of integrin-mediated signaling pathway
+LIMS2,positive regulation of substrate adhesion-dependent cell spreading
+MEGF10,apoptotic cell clearance
+MEGF10,apoptotic process involved in development
+MEGF10,cell adhesion
+MEGF10,engulfment of apoptotic cell
+MEGF10,homotypic cell-cell adhesion
+MEGF10,muscle cell development
+MEGF10,muscle cell proliferation
+MEGF10,muscle organ development
+MEGF10,myoblast migration
+MEGF10,phagocytosis
+MEGF10,receptor-mediated endocytosis
+MEGF10,recognition of apoptotic cell
+MEGF10,regulation of muscle cell differentiation
+MEGF10,regulation of skeletal muscle tissue development
+MEGF10,skeletal muscle satellite cell activation
+MEGF10,skeletal muscle satellite cell differentiation
+MEGF10,skeletal muscle satellite cell proliferation
+MOBP,nervous system development
+MOBP,vesicle transport along actin filament
+MPP7,bicellular tight junction assembly
+MPP7,establishment of cell polarity
+MPP7,positive regulation of protein-containing complex assembly
+MPP7,positive regulation of signal transduction
+MPP7,protein localization to adherens junction
+MPZL1,cell-cell signaling
+MPZL1,positive regulation of cell migration
+MPZL1,signal transduction
+MPZL1,transmembrane receptor protein tyrosine kinase signaling pathway
+MS4A3,neutrophil degranulation
+MS4A3,regulation of cell cycle
+MTHFD1L,10-formyltetrahydrofolate biosynthetic process
+MTHFD1L,embryonic neurocranium morphogenesis
+MTHFD1L,embryonic viscerocranium morphogenesis
+MTHFD1L,folic acid metabolic process
+MTHFD1L,folic acid-containing compound biosynthetic process
+MTHFD1L,folic acid-containing compound metabolic process
+MTHFD1L,formate metabolic process
+MTHFD1L,neural tube closure
+MTHFD1L,one-carbon metabolic process
+MTHFD1L,purine nucleobase biosynthetic process
+MTHFD1L,tetrahydrofolate interconversion
+MTHFD1L,tetrahydrofolate metabolic process
+MYO16,cerebellum development
+MYO16,negative regulation of cell population proliferation
+MYO16,negative regulation of G1/S transition of mitotic cell cycle
+NCS1,calcium ion transmembrane transport
+NCS1,phosphatidylinositol-mediated signaling
+NCS1,positive regulation of exocytosis
+NCS1,regulation of neuron projection development
+NCS1,regulation of presynaptic cytosolic calcium ion concentration
+NCS1,regulation of synaptic vesicle exocytosis
+NDUFAF6,biosynthetic process
+NDUFAF6,mitochondrial respiratory chain complex I assembly
+NECTIN2,acrosome assembly
+NECTIN2,adherens junction organization
+NECTIN2,cell adhesion
+NECTIN2,cell part morphogenesis
+NECTIN2,cell recognition
+NECTIN2,cilium organization
+NECTIN2,cytoskeleton organization
+NECTIN2,establishment of mitochondrion localization
+NECTIN2,fertilization
+NECTIN2,heterophilic cell-cell adhesion via plasma membrane cell adhesion molecules
+NECTIN2,homophilic cell adhesion via plasma membrane adhesion molecules
+NECTIN2,positive regulation of immunoglobulin mediated immune response
+NECTIN2,positive regulation of mast cell activation
+NECTIN2,positive regulation of natural killer cell mediated cytotoxicity
+NECTIN2,positive regulation of natural killer cell mediated cytotoxicity directed against tumor cell target
+NECTIN2,positive regulation of T cell receptor signaling pathway
+NECTIN2,regulation of immune response
+NECTIN2,regulation of viral entry into host cell
+NECTIN2,signal transduction
+NECTIN2,sperm mitochondrion organization
+NECTIN2,spermatid development
+NECTIN2,spermatid nucleus differentiation
+NECTIN2,susceptibility to natural killer cell mediated cytotoxicity
+NECTIN2,susceptibility to T cell mediated cytotoxicity
+NECTIN2,viral entry into host cell
+NECTIN2,viral process
+NECTIN2,virion attachment to host cell
+NKAIN2,regulation of sodium ion transport
+PARVB,actin cytoskeleton reorganization
+PARVB,cell adhesion
+PARVB,cell projection assembly
+PARVB,establishment or maintenance of cell polarity
+PARVB,establishment or maintenance of cell polarity regulating cell shape
+PARVB,lamellipodium assembly
+PARVB,substrate adhesion-dependent cell spreading
+PCDH11X,cell adhesion
+PCDH11X,homophilic cell adhesion via plasma membrane adhesion molecules
+PCDH11X,negative regulation of phosphatase activity
+PICALM,amyloid-beta clearance by transcytosis
+PICALM,axonogenesis
+PICALM,cell population proliferation
+PICALM,clathrin coat assembly
+PICALM,clathrin-coated pit assembly
+PICALM,clathrin-dependent endocytosis
+PICALM,dendrite morphogenesis
+PICALM,endocytosis
+PICALM,endosomal transport
+PICALM,hemopoiesis
+PICALM,iron ion homeostasis
+PICALM,iron ion import across plasma membrane
+PICALM,learning or memory
+PICALM,membrane bending
+PICALM,membrane organization
+PICALM,negative regulation of gene expression
+PICALM,negative regulation of metalloendopeptidase activity involved in amyloid precursor protein catabolic process
+PICALM,negative regulation of protein localization to cell surface
+PICALM,negative regulation of protein localization to plasma membrane
+PICALM,negative regulation of receptor-mediated endocytosis
+PICALM,positive regulation of amyloid-beta formation
+PICALM,positive regulation of aspartic-type endopeptidase activity involved in amyloid precursor protein catabolic process
+PICALM,positive regulation of GTPase activity
+PICALM,positive regulation of neuron death
+PICALM,"positive regulation of transcription, DNA-templated"
+PICALM,protein-containing complex assembly
+PICALM,receptor internalization
+PICALM,receptor-mediated endocytosis
+PICALM,regulation of amyloid-beta formation
+PICALM,regulation of aspartic-type endopeptidase activity involved in amyloid precursor protein catabolic process
+PICALM,regulation of endocytosis
+PICALM,regulation of protein localization
+PICALM,regulation of vesicle size
+PICALM,synaptic vesicle budding from presynaptic endocytic zone membrane
+PICALM,synaptic vesicle endocytosis
+PICALM,synaptic vesicle maturation
+PICALM,vesicle budding from membrane
+PICALM,vesicle cargo loading
+PICALM,vesicle-mediated transport
+PLD3,lipid catabolic process
+PLD3,lipid metabolism
+PLEKHG1,regulation of Rho protein signal transduction
+PLPP4,blastocyst hatching
+PLPP4,Fc-gamma receptor signaling pathway involved in phagocytosis
+PLPP4,phospholipid dephosphorylation
+PLPP4,phospholipid metabolic process
+PLPP4,signal transduction
+POLN,cellular response to DNA damage stimulus
+POLN,DNA repair
+POLN,DNA replication
+POLN,DNA-dependent DNA replication
+POLN,double-strand break repair via homologous recombination
+POLN,interstrand cross-link repair
+POLN,nucleic acid phosphodiester bond hydrolysis
+POLN,translesion synthesis
+PPP1R3B,carbohydrate metabolic process
+PPP1R3B,glycogen metabolic process
+PPP1R3B,protein dephosphorylation
+PPP1R3B,regulation of glycogen biosynthetic process
+PPP1R3B,regulation of glycogen catabolic process
+PPP1R3B,regulation of phosphoprotein phosphatase activity
+PRRC2C,hematopoietic progenitor cell differentiation
+PTK2B,actin filament organization
+PTK2B,activation of GTPase activity
+PTK2B,activation of Janus kinase activity
+PTK2B,adaptive immune response
+PTK2B,angiogenesis
+PTK2B,apoptotic process
+PTK2B,blood vessel endothelial cell migration
+PTK2B,bone resorption
+PTK2B,cell adhesion
+PTK2B,cell differentiation
+PTK2B,cell surface receptor signaling pathway
+PTK2B,cellular defense response
+PTK2B,cellular response to fluid shear stress
+PTK2B,cellular response to retinoic acid
+PTK2B,chemokine-mediated signaling pathway
+PTK2B,epidermal growth factor receptor signaling pathway
+PTK2B,focal adhesion assembly
+PTK2B,glial cell proliferation
+PTK2B,immune system process
+PTK2B,innate immune response
+PTK2B,integrin-mediated signaling pathway
+PTK2B,interleukin-2-mediated signaling pathway
+PTK2B,interleukin-7-mediated signaling pathway
+PTK2B,ionotropic glutamate receptor signaling pathway
+PTK2B,long-term depression
+PTK2B,long-term potentiation
+PTK2B,MAPK cascade
+PTK2B,marginal zone B cell differentiation
+PTK2B,negative regulation of apoptotic process
+PTK2B,negative regulation of bone mineralization
+PTK2B,negative regulation of cell population proliferation
+PTK2B,negative regulation of muscle cell apoptotic process
+PTK2B,negative regulation of myeloid cell differentiation
+PTK2B,negative regulation of neuron apoptotic process
+PTK2B,negative regulation of ossification
+PTK2B,negative regulation of potassium ion transport
+PTK2B,neuron projection development
+PTK2B,oocyte maturation
+PTK2B,peptidyl-tyrosine autophosphorylation
+PTK2B,peptidyl-tyrosine phosphorylation
+PTK2B,phosphorylation
+PTK2B,positive regulation of actin filament polymerization
+PTK2B,positive regulation of angiogenesis
+PTK2B,positive regulation of B cell chemotaxis
+PTK2B,positive regulation of cell growth
+PTK2B,positive regulation of cell migration
+PTK2B,positive regulation of cell population proliferation
+PTK2B,positive regulation of cell-matrix adhesion
+PTK2B,positive regulation of cytosolic calcium ion concentration
+PTK2B,positive regulation of DNA biosynthetic process
+PTK2B,positive regulation of endothelial cell migration
+PTK2B,positive regulation of ERK1 and ERK2 cascade
+PTK2B,positive regulation of excitatory postsynaptic potential
+PTK2B,positive regulation of JNK cascade
+PTK2B,positive regulation of JUN kinase activity
+PTK2B,positive regulation of neuron projection development
+PTK2B,positive regulation of nitric oxide biosynthetic process
+PTK2B,positive regulation of nitric-oxide synthase activity
+PTK2B,positive regulation of peptidyl-tyrosine phosphorylation
+PTK2B,positive regulation of phosphatidylinositol 3-kinase activity
+PTK2B,positive regulation of protein kinase activity
+PTK2B,positive regulation of protein metabolic process
+PTK2B,positive regulation of reactive oxygen species metabolic process
+PTK2B,"positive regulation of synaptic transmission, glutamatergic"
+PTK2B,positive regulation of translation
+PTK2B,positive regulation of ubiquitin-dependent protein catabolic process
+PTK2B,protein autophosphorylation
+PTK2B,protein phosphorylation
+PTK2B,protein-containing complex assembly
+PTK2B,regulation of actin cytoskeleton reorganization
+PTK2B,regulation of angiogenesis
+PTK2B,regulation of bone mineralization
+PTK2B,regulation of calcium-mediated signaling
+PTK2B,regulation of cell adhesion
+PTK2B,regulation of cell migration
+PTK2B,regulation of cell population proliferation
+PTK2B,regulation of cell shape
+PTK2B,regulation of cGMP-mediated signaling
+PTK2B,regulation of establishment of cell polarity
+PTK2B,regulation of inositol trisphosphate biosynthetic process
+PTK2B,regulation of leukocyte chemotaxis
+PTK2B,regulation of macrophage chemotaxis
+PTK2B,regulation of nitric oxide biosynthetic process
+PTK2B,regulation of NMDA receptor activity
+PTK2B,regulation of release of sequestered calcium ion into cytosol
+PTK2B,regulation of synaptic plasticity
+PTK2B,regulation of ubiquitin-dependent protein catabolic process
+PTK2B,response to calcium ion
+PTK2B,response to cAMP
+PTK2B,response to cocaine
+PTK2B,response to ethanol
+PTK2B,response to glucose
+PTK2B,response to hormone
+PTK2B,response to hydrogen peroxide
+PTK2B,response to hypoxia
+PTK2B,response to immobilization stress
+PTK2B,response to lithium ion
+PTK2B,response to mechanical stimulus
+PTK2B,response to organonitrogen compound
+PTK2B,response to osmotic stress
+PTK2B,response to reactive oxygen species
+PTK2B,response to stress
+PTK2B,signal complex assembly
+PTK2B,signal transduction
+PTK2B,sprouting angiogenesis
+PTK2B,stress fiber assembly
+PTK2B,tumor necrosis factor-mediated signaling pathway
+PTK2B,vascular endothelial growth factor receptor signaling pathway
+RELN,associative learning
+RELN,axon guidance
+RELN,brain development
+RELN,cell adhesion
+RELN,cell migration
+RELN,cell morphogenesis involved in differentiation
+RELN,central nervous system development
+RELN,cerebral cortex development
+RELN,cerebral cortex tangential migration
+RELN,dendrite development
+RELN,forebrain development
+RELN,glial cell differentiation
+RELN,hippocampus development
+RELN,lateral motor column neuron migration
+RELN,layer formation in cerebral cortex
+RELN,learning
+RELN,long-term memory
+RELN,long-term potentiation
+RELN,modulation of chemical synaptic transmission
+RELN,multicellular organism development
+RELN,neuron migration
+RELN,NMDA glutamate receptor clustering
+RELN,peptidyl-tyrosine phosphorylation
+RELN,positive regulation of AMPA receptor activity
+RELN,positive regulation of CREB transcription factor activity
+RELN,positive regulation of dendritic spine morphogenesis
+RELN,positive regulation of excitatory postsynaptic potential
+RELN,positive regulation of lateral motor column neuron migration
+RELN,positive regulation of long-term synaptic potentiation
+RELN,positive regulation of neuron projection development
+RELN,positive regulation of peptidyl-tyrosine phosphorylation
+RELN,positive regulation of phosphatidylinositol 3-kinase signaling
+RELN,positive regulation of protein kinase activity
+RELN,positive regulation of protein tyrosine kinase activity
+RELN,positive regulation of small GTPase mediated signal transduction
+RELN,positive regulation of synapse maturation
+RELN,"positive regulation of synaptic transmission, glutamatergic"
+RELN,positive regulation of TOR signaling
+RELN,postsynaptic density protein 95 clustering
+RELN,protein localization to synapse
+RELN,proteolysis
+RELN,receptor localization to synapse
+RELN,reelin-mediated signaling pathway
+RELN,regulation of behavior
+RELN,regulation of gene expression
+RELN,regulation of NMDA receptor activity
+RELN,response to pain
+RELN,spinal cord patterning
+RELN,ventral spinal cord development
+SAP30L,histone deacetylation
+SAP30L,negative regulation of transcription by RNA polymerase II
+SAP30L,"regulation of transcription, DNA-templated"
+SAP30L,"transcription, DNA-templated"
+SLC4A8,anion transmembrane transport
+SLC4A8,anion transport
+SLC4A8,bicarbonate transport
+SLC4A8,inorganic anion transport
+SLC4A8,ion transport
+SLC4A8,regulation of intracellular pH
+SLC4A8,sodium ion transport
+SLC4A8,transmembrane transport
+SORL1,cholesterol metabolic process
+SORL1,endocytosis
+SORL1,lipid metabolism
+SORL1,lipid transport
+SORL1,negative regulation of amyloid-beta formation
+SORL1,negative regulation of aspartic-type endopeptidase activity involved in amyloid precursor protein catabolic process
+SORL1,negative regulation of MAP kinase activity
+SORL1,negative regulation of metalloendopeptidase activity involved in amyloid precursor protein catabolic process
+SORL1,negative regulation of neurofibrillary tangle assembly
+SORL1,negative regulation of neurogenesis
+SORL1,negative regulation of neuron death
+SORL1,negative regulation of protein binding
+SORL1,negative regulation of protein oligomerization
+SORL1,negative regulation of tau-protein kinase activity
+SORL1,positive regulation of choline O-acetyltransferase activity
+SORL1,positive regulation of early endosome to recycling endosome transport
+SORL1,positive regulation of endocytic recycling
+SORL1,positive regulation of ER to Golgi vesicle-mediated transport
+SORL1,positive regulation of protein catabolic process
+SORL1,positive regulation of protein exit from endoplasmic reticulum
+SORL1,positive regulation of protein localization to early endosome
+SORL1,post-Golgi vesicle-mediated transport
+SORL1,protein maturation
+SORL1,protein retention in Golgi apparatus
+SORL1,protein targeting
+SORL1,protein targeting to lysosome
+SORL1,receptor-mediated endocytosis
+SORL1,regulation of smooth muscle cell migration
+SORL1,signal transduction
+SORL1,steroid metabolic process
+SORL1,transport
+SPPL2A,membrane protein ectodomain proteolysis
+SPPL2A,membrane protein intracellular domain proteolysis
+SPPL2A,membrane protein proteolysis
+SPPL2A,proteolysis
+SPPL2A,regulation of immune response
+SPPL2A,regulation of tumor necrosis factor-mediated signaling pathway
+SQSTM1,aggrephagy
+SQSTM1,apoptotic process
+SQSTM1,autophagy
+SQSTM1,autophagy of mitochondrion
+SQSTM1,cell differentiation
+SQSTM1,endosomal transport
+SQSTM1,endosome organization
+SQSTM1,immune system process
+SQSTM1,interleukin-1-mediated signaling pathway
+SQSTM1,intracellular signal transduction
+SQSTM1,macroautophagy
+SQSTM1,mitochondrion organization
+SQSTM1,mitophagy
+SQSTM1,negative regulation of apoptotic process
+SQSTM1,negative regulation of transcription by RNA polymerase II
+SQSTM1,positive regulation of apoptotic process
+SQSTM1,positive regulation of long-term synaptic potentiation
+SQSTM1,positive regulation of protein localization to plasma membrane
+SQSTM1,positive regulation of protein phosphorylation
+SQSTM1,positive regulation of transcription by RNA polymerase II
+SQSTM1,protein heterooligomerization
+SQSTM1,protein localization
+SQSTM1,protein localization to perinuclear region of cytoplasm
+SQSTM1,protein phosphorylation
+SQSTM1,regulation of I-kappaB kinase/NF-kappaB signaling
+SQSTM1,regulation of mitochondrion organization
+SQSTM1,regulation of protein complex stability
+SQSTM1,regulation of Ras protein signal transduction
+SQSTM1,response to ischemia
+SQSTM1,response to mitochondrial depolarisation
+SQSTM1,response to stress
+SQSTM1,selective autophagy
+SQSTM1,ubiquitin-dependent protein catabolic process
+ST18,interleukin-1-mediated signaling pathway
+ST18,interleukin-6-mediated signaling pathway
+ST18,negative regulation of cell population proliferation
+ST18,negative regulation of transcription by RNA polymerase II
+ST18,positive regulation of cysteine-type endopeptidase activity involved in apoptotic signaling pathway
+ST18,positive regulation of transcription by RNA polymerase II
+ST18,"regulation of transcription, DNA-templated"
+ST18,"transcription, DNA-templated"
+ST18,tumor necrosis factor-mediated signaling pathway
+STK11,activation of protein kinase activity
+STK11,anoikis
+STK11,apoptotic process
+STK11,autophagy
+STK11,axonogenesis
+STK11,canonical Wnt signaling pathway
+STK11,cell cycle
+STK11,cell differentiation
+STK11,cellular response to DNA damage stimulus
+STK11,cellular response to UV-B
+STK11,dendrite extension
+STK11,establishment of cell polarity
+STK11,glucose homeostasis
+STK11,Golgi localization
+STK11,intrinsic apoptotic signaling pathway by p53 class mediator
+STK11,negative regulation of canonical Wnt signaling pathway
+STK11,negative regulation of cell growth
+STK11,negative regulation of cell population proliferation
+STK11,negative regulation of cold-induced thermogenesis
+STK11,negative regulation of epithelial cell proliferation involved in prostate gland development
+STK11,negative regulation of lipid biosynthetic process
+STK11,negative regulation of TORC1 signaling
+STK11,nervous system development
+STK11,peptidyl-serine phosphorylation
+STK11,peptidyl-threonine phosphorylation
+STK11,phosphorylation
+STK11,positive regulation of autophagy
+STK11,positive regulation of axonogenesis
+STK11,positive regulation of peptidyl-tyrosine phosphorylation
+STK11,positive regulation of protein localization to nucleus
+STK11,positive regulation of protein serine/threonine kinase activity
+STK11,positive regulation of transforming growth factor beta receptor signaling pathway
+STK11,positive thymic T cell selection
+STK11,protein autophosphorylation
+STK11,protein dephosphorylation
+STK11,protein phosphorylation
+STK11,regulation of cell growth
+STK11,regulation of dendrite morphogenesis
+STK11,regulation of protein kinase B signaling
+STK11,regulation of signal transduction by p53 class mediator
+STK11,regulation of Wnt signaling pathway
+STK11,response to ionizing radiation
+STK11,spermatogenesis
+STK11,T cell receptor signaling pathway
+STK11,TCR signalosome assembly
+STK11,tissue homeostasis
+STK11,vasculature development
+STK24,activation of protein kinase activity
+STK24,apoptotic process
+STK24,cellular response to starvation
+STK24,execution phase of apoptosis
+STK24,intrinsic apoptotic signaling pathway in response to oxidative stress
+STK24,MAPK cascade
+STK24,negative regulation of cell migration
+STK24,neuron projection morphogenesis
+STK24,phosphorylation
+STK24,protein autophosphorylation
+STK24,protein phosphorylation
+STK24,regulation of apoptotic process
+STK24,regulation of axon regeneration
+STK24,regulation of mitotic cell cycle
+STK24,response to hydrogen peroxide
+STK24,signal transduction
+STK24,stress-activated protein kinase signaling cascade
+STK32B,intracellular signal transduction
+STK32B,peptidyl-serine phosphorylation
+STK32B,phosphorylation
+STK32B,protein phosphorylation
+TGM6,peptide cross-linking
+TOMM40,ion transport
+TOMM40,macroautophagy
+TOMM40,protein import into mitochondrial matrix
+TOMM40,protein targeting to mitochondrion
+TOMM40,protein transport
+TOMM40,transmembrane transport
+TREM2,amyloid-beta clearance
+TREM2,apoptotic cell clearance
+TREM2,cellular response to amyloid-beta
+TREM2,cellular response to lipoteichoic acid
+TREM2,cellular response to peptidoglycan
+TREM2,complement-mediated synapse pruning
+TREM2,defense response to bacterium
+TREM2,dendritic cell differentiation
+TREM2,detection of lipopolysaccharide
+TREM2,detection of lipoteichoic acid
+TREM2,detection of peptidoglycan
+TREM2,humoral immune response
+TREM2,import into cell
+TREM2,innate immune response
+TREM2,microglial cell activation
+TREM2,microglial cell activation involved in immune response
+TREM2,microglial cell proliferation
+TREM2,negative regulation of apoptotic process
+TREM2,negative regulation of autophagic cell death
+TREM2,negative regulation of autophagy
+TREM2,negative regulation of interleukin-1 beta production
+TREM2,negative regulation of tumor necrosis factor production
+TREM2,neuroinflammatory response
+TREM2,osteoclast differentiation
+TREM2,"phagocytosis, engulfment"
+TREM2,positive regulation of amyloid-beta clearance
+TREM2,positive regulation of antigen processing and presentation of peptide antigen via MHC class II
+TREM2,positive regulation of astrocyte activation
+TREM2,positive regulation of ATP biosynthetic process
+TREM2,positive regulation of C-C chemokine receptor CCR7 signaling pathway
+TREM2,positive regulation of calcium-mediated signaling
+TREM2,positive regulation of CAMKK-AMPK signaling cascade
+TREM2,positive regulation of CD40 signaling pathway
+TREM2,positive regulation of chemotaxis
+TREM2,positive regulation of engulfment of apoptotic cell
+TREM2,positive regulation of ERK1 and ERK2 cascade
+TREM2,positive regulation of gene expression
+TREM2,positive regulation of interleukin-10 production
+TREM2,positive regulation of inward rectifier potassium channel activity
+TREM2,positive regulation of macrophage fusion
+TREM2,positive regulation of microglial cell activation
+TREM2,positive regulation of microglial cell migration
+TREM2,positive regulation of mitochondrion organization
+TREM2,positive regulation of neuroinflammatory response
+TREM2,positive regulation of NIK/NF-kappaB signaling
+TREM2,positive regulation of osteoclast differentiation
+TREM2,positive regulation of peptidyl-tyrosine phosphorylation
+TREM2,"positive regulation of phagocytosis, engulfment"
+TREM2,positive regulation of proteasomal protein catabolic process
+TREM2,positive regulation of protein localization to plasma membrane
+TREM2,positive regulation of protein phosphorylation
+TREM2,positive regulation of protein secretion
+TREM2,positive regulation of TOR signaling
+TREM2,regulation of gene expression
+TREM2,regulation of immune response
+TREM2,regulation of innate immune response
+TREM2,regulation of interleukin-6 production
+TREM2,regulation of intracellular signal transduction
+TREM2,regulation of macrophage inflammatory protein 1 alpha production
+TREM2,regulation of peptidyl-tyrosine phosphorylation
+TREM2,regulation of plasma membrane bounded cell projection organization
+TREM2,regulation of resting membrane potential
+TREM2,regulation of TOR signaling
+TREM2,response to ischemia
+TREM2,signal transduction
+TRIP4,intracellular estrogen receptor signaling pathway
+TRIP4,"positive regulation of transcription, DNA-templated"
+TRIP4,regulation of myoblast differentiation
+TRIP4,"regulation of transcription, DNA-templated"
+TRIP4,toxin transport
+TRIP4,"transcription, DNA-templated"
+VSNL1,negative regulation of insulin secretion
+VSNL1,positive regulation of exocytosis
+VSNL1,positive regulation of insulin secretion involved in cellular response to glucose stimulus
+ZNF320,regulation of transcription by RNA polymerase II
+ZNF320,"regulation of transcription, DNA-templated"
+ZNF320,"transcription, DNA-templated"
