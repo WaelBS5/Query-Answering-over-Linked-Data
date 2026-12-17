@@ -1,0 +1,5 @@
+SELECT ?venue (COUNT(DISTINCT ?pub) AS ?n) WHERE {
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       dblp:publishedIn ?venue .
+}
+GROUP BY ?venue ORDER BY DESC(?n)

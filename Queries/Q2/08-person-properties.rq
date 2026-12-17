@@ -1,0 +1,6 @@
+SELECT ?p (COUNT(*) AS ?n) WHERE {
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       dblp:authoredBy ?author .
+  ?author ?p ?o .
+}
+GROUP BY ?p ORDER BY DESC(?n)

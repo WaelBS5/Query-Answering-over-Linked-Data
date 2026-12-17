@@ -1,0 +1,5 @@
+SELECT ?year (COUNT(DISTINCT ?pub) AS ?papers) WHERE {
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       dblp:yearOfPublication ?year .
+}
+GROUP BY ?year ORDER BY ?year
