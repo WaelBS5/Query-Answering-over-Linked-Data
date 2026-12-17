@@ -1,0 +1,17 @@
+CONSTRUCT {
+  ?author dblp:primaryCreatorName  ?name .
+  ?pub    dblp:authoredBy          ?author .
+  ?pub    dblp:publishedInStream   <https://dblp.org/streams/conf/semweb> .
+  ?pub    dblp:publishedIn         ?venue .
+  ?pub    dblp:yearOfPublication   ?year .
+  ?pub    dblp:title               ?title .
+}
+WHERE {
+  VALUES ?name  { "Axel-Cyrille Ngonga Ngomo" }
+  VALUES ?venue { "ISWC" "ISWC (1)" "ISWC (2)" "ISWC (3)" "ISWC/ASWC" }
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       a dblp:Inproceedings ;
+       dblp:publishedIn ?venue ; dblp:authoredBy ?author ;
+       dblp:yearOfPublication ?year ; dblp:title ?title .
+  ?author dblp:primaryCreatorName ?name .
+}
