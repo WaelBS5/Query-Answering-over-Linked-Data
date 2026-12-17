@@ -1,12 +1,16 @@
-# Query Answering over Linked Data
+<h1 align="center">Query Answering over Linked Data</h1>
 
-> Completeness is not correctness of intent — three tests of SPARQL against public knowledge graphs.
- 
-[![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](Query%20Answering%20Over%20Linked%20Data.pdf)
-[![Data](https://img.shields.io/badge/data-CC0-green)](#licence)
-[![SPARQL](https://img.shields.io/badge/SPARQL-1.1-blue)](https://www.w3.org/TR/sparql11-query/)
-[![Endpoints](https://img.shields.io/badge/endpoints-Wikidata%20%7C%20dblp-orange)](#endpoints)
- 
+<p align="center">
+  <i>Completeness is not correctness of intent &mdash; three tests of SPARQL against public knowledge graphs.</i>
+</p>
+
+<p align="center">
+  <a href="Query%20Answering%20Over%20Linked%20Data.pdf"><img src="https://img.shields.io/badge/paper-PDF-b31b1b" alt="Paper"></a>
+  <a href="#licence"><img src="https://img.shields.io/badge/data-CC0-green" alt="Data CC0"></a>
+  <a href="https://www.w3.org/TR/sparql11-query/"><img src="https://img.shields.io/badge/SPARQL-1.1-blue" alt="SPARQL 1.1"></a>
+  <a href="#endpoints"><img src="https://img.shields.io/badge/endpoints-Wikidata%20%7C%20dblp-orange" alt="Endpoints"></a>
+</p>
+
 Linked data promises answers that are complete and checkable; large language models produce answers that are fluent and fast. We test both over two public SPARQL endpoints, verify an LLM's quantitative answer claim by claim, and return `CONSTRUCT` justifications from which every reported count can be independently recovered.
  
 **[Read the paper →](Query%20Answering%20Over%20Linked%20Data.pdf)** (5 pages)
