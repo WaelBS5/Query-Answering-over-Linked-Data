@@ -1,0 +1,7 @@
+SELECT ?direction (COUNT(DISTINCT ?gene) AS ?n) WHERE {
+  { wd:Q11081 wdt:P2293 ?gene .  BIND("disease -> gene" AS ?direction) }
+  UNION
+  { ?gene wdt:P2293 wd:Q11081 .  BIND("gene -> disease" AS ?direction) }
+}
+GROUP BY ?direction
+

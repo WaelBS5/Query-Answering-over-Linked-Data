@@ -1,0 +1,8 @@
+SELECT DISTINCT ?geneLabel ?processLabel WHERE {
+  wd:Q11081     wdt:P2293 ?gene .
+  ?gene         wdt:P688  ?gene_product .
+  ?gene_product wdt:P682  ?process .
+  ?process (wdt:P279|wdt:P361)* wd:Q828130 .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+ORDER BY ?geneLabel
