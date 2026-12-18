@@ -1,0 +1,12 @@
+SELECT ?name (COUNT(DISTINCT ?pub) AS ?papers)
+             (COUNT(DISTINCT ?coauthor) AS ?coauthors) WHERE {
+  VALUES ?venue { "ISWC" "ISWC (1)" "ISWC (2)" "ISWC (3)" "ISWC/ASWC" }
+  ?pub dblp:publishedInStream <https://dblp.org/streams/conf/semweb> ;
+       a dblp:Inproceedings ;
+       dblp:publishedIn ?venue ;
+       dblp:authoredBy ?author ;
+       dblp:authoredBy ?coauthor .
+  ?author dblp:primaryCreatorName ?name .
+  FILTER(?coauthor != ?author)
+}
+GROUP BY ?name ORDER BY DESC(?papers) LIMIT 20
