@@ -13,7 +13,7 @@
 
 Linked data promises answers that are complete and checkable; large language models produce answers that are fluent and fast. We test both over two public SPARQL endpoints, verify an LLM's quantitative answer claim by claim, and return `CONSTRUCT` justifications from which every reported count can be independently recovered.
  
-**[Read the paper →](Query%20Answering%20Over%20Linked%20Data.pdf)** (5 pages)
+**[Read the paper →](paper.pdf)** (5 pages)
 
 ## Quick start
 
