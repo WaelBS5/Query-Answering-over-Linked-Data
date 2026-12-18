@@ -96,4 +96,4 @@ Results/        raw endpoint output, unedited
 Two traps that cost us real time, both documented in the paper:
 
 - **Always `COUNT(DISTINCT ?x)`.** dblp records carry multiple type and stream statements, so `COUNT(*)` roughly doubles the entity count (7,618 vs 3,806).
-- **No `FILTER` inside `OPTIONAL` on an outer variable.** Legal SPARQL, but QLever returns zero. Use a plain join with a top-level `FILTER` —  see [`Queries/q2/06-coauthors.rq`](Queries/q2/06-coauthors.rq).
+- **No `FILTER` inside `OPTIONAL` on an outer variable.** Legal SPARQL, but QLever returns zero. Use a plain join with a top-level `FILTER` —  see [`Queries/Q2/11-coauthors.rq`](Queries/Q2/11-coauthors.rq)
